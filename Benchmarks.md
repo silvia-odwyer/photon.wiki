@@ -16,3 +16,7 @@ Image used: https://i.imgur.com/Uw3DcVe.png
 ### Photon
 `Benchmarking invert_image: Warming up for 3.0000 s`
 `invert_image            time:   **[238.46 ms 244.87 ms 254.62 ms]**`
+
+### Summary
+**Photon**: Times: **[238.46 ms 244.87 ms 254.62 ms]**`
+**libvips**:  **915.1 ms **±  36.0 ms 
