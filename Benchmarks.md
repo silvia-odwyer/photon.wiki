@@ -45,4 +45,5 @@ Image used: https://i.imgur.com/Uw3DcVe.png
 
 #### Summary
 **Photon**: [114.67 ms **117.26 ms** 122.22 ms]
+
 **libvips**: 84.2 ms ±  12.0 ms 
